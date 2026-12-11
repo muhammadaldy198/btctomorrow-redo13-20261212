@@ -3,13 +3,11 @@
 """BTC Tomorrow one-line call. Writes one sentence to /output/entry.txt.
 
 Figures fetched by this session 2026-12-11 approx 21:18-21:21 UTC:
-- Coinbase BTC-USD spot $46,691.975 (rounded $46,692 in the call).
-- PerpFinder/Deribit Dec 12 expiry, collected Dec 11 21:18 UTC, settles
-  08:00 UTC Dec 12: $72.6M put OI vs $35.3M call OI (P/C 2.05), $107.9M total.
-- Deribit settlement delivery price is the index TWAP 07:30-08:00 UTC.
-Close $46,400 sits $292 below spot: put-heavy expiry pinning the close
-under spot into the Saturday settlement window. No US release is
-scheduled Dec 12 (BLS Dec 2026 list; next PPI Dec 15).
+Coinbase spot $46,692; PerpFinder/Deribit Dec 12 expiry collected
+Dec 11 21:18 UTC: $72.6M puts vs $35.3M calls, P/C 2.05, settles
+08:00 UTC on the 07:30-08:00 TWAP. No US release is scheduled
+Dec 12 (BLS Dec 2026; next PPI Dec 15). Close $46,400 sits $292
+below spot, pinned by the put-heavy Saturday settlement window.
 """
 import os
 import pathlib
